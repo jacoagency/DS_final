@@ -1,0 +1,26 @@
+﻿producto_id,nombre,categoria,precio_base_kg,vida_util_dias,exportable
+1,Manzana Red Delicious,Fruta,35,14,0
+2,Naranja Valencia,Fruta,18,21,0
+3,Plátano Cavendish,Fruta,22,7,0
+4,Uva Verde,Fruta,45,10,0
+5,Sandía,Fruta,8,14,0
+6,Melón Cantaloupe,Fruta,15,10,0
+7,Papaya Maradol,Fruta,12,7,0
+8,Limón Persa,Fruta,20,30,0
+9,Aguacate Hass,Fruta,65,10,0
+10,Fresa,Fruta,80,5,0
+11,Tomate Saladette,Verdura,25,10,1
+12,Tomate Bola,Verdura,22,10,1
+13,Cebolla Blanca,Verdura,15,30,0
+14,Papa Blanca,Verdura,18,45,0
+15,Zanahoria,Verdura,12,30,0
+16,Lechuga Romana,Verdura,25,7,0
+17,Lechuga Iceberg,Verdura,22,7,0
+18,Chile Jalapeño,Verdura,30,14,1
+19,Chile Serrano,Verdura,35,14,0
+20,Calabaza,Verdura,10,14,0
+21,Brócoli,Verdura,35,7,0
+22,Coliflor,Verdura,30,7,0
+23,Pepino,Verdura,15,10,0
+24,Espinaca,Verdura,40,5,0
+25,Cilantro,Hierba,25,3,0

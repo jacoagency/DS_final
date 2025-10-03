@@ -1,0 +1,151 @@
+﻿cliente_id,nombre,tipo,ciudad,estado,segmento,credito_dias,fecha_registro
+1,Cliente 1,Hotel,Hermosillo,Sonora,Premium,15,2025-04-13
+2,Cliente 2,Mercado Local,Obregón,Sonora,Premium,60,2024-06-27
+3,Cliente 3,Restaurante,Chihuahua,Chihuahua,Premium,15,2024-04-03
+4,Cliente 4,Mercado Local,Chihuahua,Chihuahua,Standard,15,2024-05-31
+5,Cliente 5,Supermercado,Matamoros,Tamaulipas,Básico,45,2024-09-19
+6,Cliente 6,Supermercado,Matamoros,Tamaulipas,Standard,0,2025-05-31
+7,Cliente 7,Hotel,Culiacán,Sinaloa,Standard,60,2024-12-06
+8,Cliente 8,Mercado Local,Juárez,Chihuahua,Premium,45,2025-06-14
+9,Cliente 9,Mercado Local,Tampico,Tamaulipas,Standard,60,2025-02-18
+10,Cliente 10,Supermercado,Hermosillo,Sonora,Standard,0,2025-01-07
+11,Cliente 11,Hotel,Nogales,Sonora,Standard,30,2025-03-20
+12,Cliente 12,Supermercado,Gómez Palacio,Durango,Básico,30,2023-10-04
+13,Cliente 13,Supermercado,Obregón,Sonora,Básico,15,2025-03-19
+14,Cliente 14,Hotel,Mexicali,Baja California,Básico,60,2025-01-21
+15,Cliente 15,Supermercado,Durango,Durango,Premium,30,2024-07-19
+16,Cliente 16,Supermercado,Matamoros,Tamaulipas,Básico,30,2025-01-28
+17,Cliente 17,Mayorista,Mexicali,Baja California,Premium,30,2025-04-13
+18,Cliente 18,Mercado Local,Guadalupe,Nuevo León,Básico,30,2024-01-13
+19,Cliente 19,Mayorista,Los Mochis,Sinaloa,Standard,15,2025-04-14
+20,Cliente 20,Restaurante,Tijuana,Baja California,Premium,15,2023-11-30
+21,Cliente 21,Mayorista,Monclova,Coahuila,Básico,0,2024-08-04
+22,Cliente 22,Mayorista,Los Mochis,Sinaloa,Básico,30,2024-02-14
+23,Cliente 23,Mercado Local,Chihuahua,Chihuahua,Standard,30,2025-05-11
+24,Cliente 24,Supermercado,Reynosa,Tamaulipas,Standard,0,2024-12-07
+25,Cliente 25,Restaurante,Monclova,Coahuila,Básico,30,2023-11-18
+26,Cliente 26,Hotel,Monterrey,Nuevo León,Premium,60,2024-03-08
+27,Cliente 27,Mayorista,Juárez,Chihuahua,Premium,0,2024-08-27
+28,Cliente 28,Restaurante,Matamoros,Tamaulipas,Premium,60,2025-06-14
+29,Cliente 29,Mayorista,Obregón,Sonora,Premium,60,2025-04-27
+30,Cliente 30,Mayorista,Monclova,Coahuila,Básico,15,2024-12-05
+31,Cliente 31,Mercado Local,Culiacán,Sinaloa,Básico,15,2024-10-18
+32,Cliente 32,Hotel,Los Mochis,Sinaloa,Standard,60,2024-05-28
+33,Cliente 33,Supermercado,Hermosillo,Sonora,Premium,30,2025-08-12
+34,Cliente 34,Supermercado,Guadalupe,Nuevo León,Premium,0,2023-11-26
+35,Cliente 35,Restaurante,Chihuahua,Chihuahua,Premium,30,2025-06-22
+36,Cliente 36,Mayorista,San Pedro,Nuevo León,Premium,60,2025-04-20
+37,Cliente 37,Mayorista,Tijuana,Baja California,Standard,15,2025-05-29
+38,Cliente 38,Mayorista,Obregón,Sonora,Standard,45,2024-07-09
+39,Cliente 39,Restaurante,Ensenada,Baja California,Básico,0,2025-07-02
+40,Cliente 40,Hotel,Los Mochis,Sinaloa,Premium,15,2025-02-18
+41,Cliente 41,Mayorista,Guadalupe,Nuevo León,Premium,45,2025-02-27
+42,Cliente 42,Supermercado,Reynosa,Tamaulipas,Premium,45,2024-02-17
+43,Cliente 43,Mercado Local,Hermosillo,Sonora,Premium,0,2025-01-03
+44,Cliente 44,Mayorista,Torreón,Coahuila,Standard,15,2024-07-19
+45,Cliente 45,Mayorista,Chihuahua,Chihuahua,Premium,45,2024-12-05
+46,Cliente 46,Mayorista,Mexicali,Baja California,Básico,60,2023-10-26
+47,Cliente 47,Supermercado,Tijuana,Baja California,Standard,15,2025-07-05
+48,Cliente 48,Restaurante,Juárez,Chihuahua,Premium,60,2024-05-02
+49,Cliente 49,Mercado Local,Saltillo,Coahuila,Premium,15,2025-06-24
+50,Cliente 50,Supermercado,Obregón,Sonora,Standard,0,2024-01-28
+51,Cliente 51,Mercado Local,Guadalupe,Nuevo León,Premium,60,2025-06-11
+52,Cliente 52,Mercado Local,Los Mochis,Sinaloa,Básico,60,2024-10-14
+53,Cliente 53,Hotel,Matamoros,Tamaulipas,Premium,30,2024-07-24
+54,Cliente 54,Hotel,Monclova,Coahuila,Standard,30,2025-06-20
+55,Cliente 55,Mercado Local,Juárez,Chihuahua,Básico,0,2025-06-19
+56,Cliente 56,Hotel,Guadalupe,Nuevo León,Premium,30,2025-06-24
+57,Cliente 57,Hotel,San Pedro,Nuevo León,Premium,45,2024-02-24
+58,Cliente 58,Mercado Local,Tampico,Tamaulipas,Premium,60,2024-10-31
+59,Cliente 59,Hotel,Hermosillo,Sonora,Premium,0,2024-02-14
+60,Cliente 60,Hotel,Torreón,Coahuila,Básico,15,2024-09-16
+61,Cliente 61,Hotel,Guadalupe,Nuevo León,Básico,45,2024-12-19
+62,Cliente 62,Mayorista,Chihuahua,Chihuahua,Standard,0,2025-08-30
+63,Cliente 63,Hotel,Durango,Durango,Premium,45,2024-02-16
+64,Cliente 64,Restaurante,Los Mochis,Sinaloa,Premium,0,2025-04-03
+65,Cliente 65,Mercado Local,Juárez,Chihuahua,Básico,15,2024-06-19
+66,Cliente 66,Hotel,Saltillo,Coahuila,Standard,0,2024-09-01
+67,Cliente 67,Supermercado,Guadalupe,Nuevo León,Básico,0,2024-09-05
+68,Cliente 68,Supermercado,Los Mochis,Sinaloa,Premium,15,2025-03-05
+69,Cliente 69,Supermercado,Culiacán,Sinaloa,Básico,30,2024-07-08
+70,Cliente 70,Supermercado,San Pedro,Nuevo León,Básico,0,2024-08-07
+71,Cliente 71,Supermercado,Juárez,Chihuahua,Premium,45,2024-09-09
+72,Cliente 72,Supermercado,Matamoros,Tamaulipas,Premium,15,2024-07-21
+73,Cliente 73,Restaurante,Gómez Palacio,Durango,Standard,30,2023-11-16
+74,Cliente 74,Mercado Local,Los Mochis,Sinaloa,Standard,0,2025-05-07
+75,Cliente 75,Mercado Local,Matamoros,Tamaulipas,Standard,0,2025-05-14
+76,Cliente 76,Hotel,Mazatlán,Sinaloa,Standard,60,2024-03-28
+77,Cliente 77,Mercado Local,Nogales,Sonora,Premium,30,2025-07-19
+78,Cliente 78,Mercado Local,Culiacán,Sinaloa,Básico,15,2024-08-26
+79,Cliente 79,Hotel,Culiacán,Sinaloa,Básico,30,2023-10-24
+80,Cliente 80,Hotel,Obregón,Sonora,Básico,30,2023-10-21
+81,Cliente 81,Mayorista,Mazatlán,Sinaloa,Básico,30,2024-02-13
+82,Cliente 82,Mayorista,Saltillo,Coahuila,Básico,45,2023-10-10
+83,Cliente 83,Mercado Local,Monclova,Coahuila,Standard,45,2024-02-19
+84,Cliente 84,Hotel,Juárez,Chihuahua,Premium,45,2024-01-18
+85,Cliente 85,Mayorista,Gómez Palacio,Durango,Standard,15,2024-03-28
+86,Cliente 86,Supermercado,Ensenada,Baja California,Básico,0,2024-11-16
+87,Cliente 87,Supermercado,Durango,Durango,Básico,30,2025-01-15
+88,Cliente 88,Restaurante,Monterrey,Nuevo León,Premium,15,2024-05-04
+89,Cliente 89,Mayorista,Nogales,Sonora,Básico,60,2025-02-15
+90,Cliente 90,Mayorista,Mazatlán,Sinaloa,Premium,15,2023-11-01
+91,Cliente 91,Mayorista,Chihuahua,Chihuahua,Premium,15,2024-03-21
+92,Cliente 92,Mercado Local,Tijuana,Baja California,Premium,0,2024-05-23
+93,Cliente 93,Mercado Local,Torreón,Coahuila,Básico,60,2024-10-13
+94,Cliente 94,Mercado Local,Ensenada,Baja California,Standard,60,2024-06-03
+95,Cliente 95,Mayorista,Monclova,Coahuila,Standard,30,2024-12-23
+96,Cliente 96,Mayorista,Tampico,Tamaulipas,Básico,15,2024-11-25
+97,Cliente 97,Hotel,Tijuana,Baja California,Premium,30,2024-09-24
+98,Cliente 98,Supermercado,Durango,Durango,Premium,15,2024-08-06
+99,Cliente 99,Supermercado,Monclova,Coahuila,Premium,45,2024-07-12
+100,Cliente 100,Mayorista,Gómez Palacio,Durango,Premium,15,2024-06-29
+101,Cliente 101,Restaurante,Los Mochis,Sinaloa,Básico,45,2024-05-02
+102,Cliente 102,Hotel,Juárez,Chihuahua,Standard,45,2024-02-29
+103,Cliente 103,Supermercado,San Pedro,Nuevo León,Standard,45,2024-04-23
+104,Cliente 104,Hotel,Juárez,Chihuahua,Básico,45,2025-03-17
+105,Cliente 105,Mercado Local,Tijuana,Baja California,Básico,0,2024-07-26
+106,Cliente 106,Mayorista,Chihuahua,Chihuahua,Premium,45,2025-02-28
+107,Cliente 107,Mayorista,Juárez,Chihuahua,Standard,15,2024-05-25
+108,Cliente 108,Mayorista,Gómez Palacio,Durango,Standard,45,2024-12-18
+109,Cliente 109,Restaurante,Nogales,Sonora,Básico,60,2025-07-11
+110,Cliente 110,Restaurante,Durango,Durango,Básico,0,2025-08-02
+111,Cliente 111,Restaurante,Monterrey,Nuevo León,Básico,15,2025-01-01
+112,Cliente 112,Restaurante,Torreón,Coahuila,Básico,15,2024-05-14
+113,Cliente 113,Supermercado,Reynosa,Tamaulipas,Básico,60,2025-05-08
+114,Cliente 114,Restaurante,Torreón,Coahuila,Básico,0,2024-10-18
+115,Cliente 115,Supermercado,Mazatlán,Sinaloa,Premium,60,2023-11-30
+116,Cliente 116,Hotel,Monterrey,Nuevo León,Básico,60,2025-05-02
+117,Cliente 117,Mercado Local,Juárez,Chihuahua,Standard,30,2025-06-24
+118,Cliente 118,Mayorista,Durango,Durango,Standard,0,2024-06-16
+119,Cliente 119,Supermercado,Gómez Palacio,Durango,Standard,15,2024-03-17
+120,Cliente 120,Mercado Local,Tampico,Tamaulipas,Standard,45,2024-06-13
+121,Cliente 121,Supermercado,Reynosa,Tamaulipas,Premium,30,2024-05-29
+122,Cliente 122,Mercado Local,San Pedro,Nuevo León,Básico,45,2024-09-23
+123,Cliente 123,Hotel,Juárez,Chihuahua,Premium,45,2025-01-28
+124,Cliente 124,Hotel,Gómez Palacio,Durango,Standard,60,2024-11-24
+125,Cliente 125,Restaurante,Chihuahua,Chihuahua,Premium,45,2024-04-20
+126,Cliente 126,Mayorista,Guadalupe,Nuevo León,Básico,45,2024-06-01
+127,Cliente 127,Hotel,Chihuahua,Chihuahua,Premium,45,2024-12-27
+128,Cliente 128,Mercado Local,Tampico,Tamaulipas,Standard,45,2024-02-14
+129,Cliente 129,Mercado Local,Gómez Palacio,Durango,Standard,30,2024-05-26
+130,Cliente 130,Hotel,Reynosa,Tamaulipas,Premium,0,2025-02-17
+131,Cliente 131,Mercado Local,Durango,Durango,Básico,15,2025-02-18
+132,Cliente 132,Mayorista,Guadalupe,Nuevo León,Standard,60,2024-03-14
+133,Cliente 133,Supermercado,Matamoros,Tamaulipas,Standard,15,2024-08-29
+134,Cliente 134,Restaurante,Torreón,Coahuila,Básico,60,2025-04-26
+135,Cliente 135,Restaurante,Matamoros,Tamaulipas,Básico,30,2025-04-26
+136,Cliente 136,Restaurante,Tijuana,Baja California,Básico,30,2024-05-10
+137,Cliente 137,Hotel,Mexicali,Baja California,Premium,0,2024-12-18
+138,Cliente 138,Restaurante,Tijuana,Baja California,Standard,45,2025-06-19
+139,Cliente 139,Supermercado,Chihuahua,Chihuahua,Básico,30,2025-06-07
+140,Cliente 140,Mercado Local,Monterrey,Nuevo León,Standard,60,2024-01-01
+141,Cliente 141,Mayorista,Guadalupe,Nuevo León,Standard,45,2024-11-02
+142,Cliente 142,Mercado Local,Mazatlán,Sinaloa,Básico,0,2023-12-18
+143,Cliente 143,Supermercado,Hermosillo,Sonora,Standard,0,2025-03-26
+144,Cliente 144,Mercado Local,Monterrey,Nuevo León,Premium,15,2025-08-31
+145,Cliente 145,Mercado Local,Mazatlán,Sinaloa,Standard,30,2025-07-31
+146,Cliente 146,Hotel,San Pedro,Nuevo León,Básico,45,2025-06-22
+147,Cliente 147,Mercado Local,San Pedro,Nuevo León,Básico,15,2024-06-24
+148,Cliente 148,Supermercado,Obregón,Sonora,Básico,15,2024-12-04
+149,Cliente 149,Restaurante,Saltillo,Coahuila,Premium,30,2024-01-02
+150,Cliente 150,Restaurante,Reynosa,Tamaulipas,Standard,30,2024-07-17
